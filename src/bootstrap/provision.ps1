@@ -17,7 +17,7 @@ $chefPolicyUrl = Get-Setting 'CHEF_POLICY_URL' "https://github.com/gusztavvargad
 $chefPolicyPath = Get-Setting 'CHEF_POLICY_PATH' ''
 $chefAttributes = Get-Setting 'CHEF_ATTRIBUTES' 'default'
 $chefRunList = Get-Setting 'CHEF_RUN_LIST' ''
-$chocolateyVersion = Get-Setting 'CHOCOLATEY_VERSION' '2.7.3'
+$chocolateyVersion = Get-Setting 'CHOCOLATEY_VERSION' '2.7.5'
 
 $principal = New-Object Security.Principal.WindowsPrincipal ([Security.Principal.WindowsIdentity]::GetCurrent())
 $elevated = $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
