@@ -1,7 +1,7 @@
 default['gusztavvargadr_virtualbox']['options']['tools']['app:7.2'] = {
   'windows' => {
     'package' => 'virtualbox',
-    'version' => '7.2.14',
+    'version' => '7.2.22',
   },
   'ubuntu' => {
     'package' => 'virtualbox-7.2',
