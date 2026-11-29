@@ -20,7 +20,7 @@ platforms:
     driver:
       box: gusztavvargadr/kitchen-windows-2025
     provisioner:
-      install_msi_url: https://packages.cinc.sh/files/stable/cinc/18.11.11/windows/2016/cinc-18.11.11-1-x64.msi
+      install_msi_url: https://packages.cinc.sh/files/stable/cinc/18.11.11/windows/2016/cinc-18.11.11-2-x64.msi
       chef_omnibus_root: $env:systemdrive\cinc-project\cinc
     transport:
       elevated: true
@@ -29,7 +29,7 @@ platforms:
     driver:
       box: gusztavvargadr/kitchen-windows-2022
     provisioner:
-      install_msi_url: https://packages.cinc.sh/files/stable/cinc/18.11.11/windows/2016/cinc-18.11.11-1-x64.msi
+      install_msi_url: https://packages.cinc.sh/files/stable/cinc/18.11.11/windows/2016/cinc-18.11.11-2-x64.msi
       chef_omnibus_root: $env:systemdrive\cinc-project\cinc
     transport:
       elevated: true

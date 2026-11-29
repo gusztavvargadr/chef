@@ -3,3 +3,4 @@ gusztavvargadr_dotnet:
     sdk:8.0:
     sdk:9.0:
     sdk:10.0:
+    sdk:11.0:
